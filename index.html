@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lingua Franca - The English Communication Club</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo-container">
+                <img src="clg logo.jpeg" alt="College Logo" class="college-logo">
+                <div class="logo">Lingua Franca</div>
+                <img src="club logo.jpeg" alt="Club Logo" class="club-logo">
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#dean">Dean</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#students">Student Coordinators</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle dark mode">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Banner Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Club Lingua Franca</h1>
+            <h2>Speak...Shine...Succeed!</h2>
+            <div class="welcome-message">
+                <p id="welcome-text">Welcome Freshmen to Comfluent 2025 – Wishing You All the Best!</p>
+            </div>
+            
+            <!-- Celebration Popup -->
+            <div id="celebration-popup" class="celebration-popup">
+                <div class="confetti-container"></div>
+                <div class="popup-content">
+                    <span class="close-popup">&times;</span>
+                    <h2>Congratulations!</h2>
+                    <p>Welcome to Lingua Franca - The English Communication Club!</p>
+                </div>
+            </div>
+            
+            <!-- Balloon Container -->
+            <div id="balloon-container" class="balloon-container"></div>
+            <a href="#about" class="btn">Learn More</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Lingua Franca is the premier English Communication Club dedicated to enhancing students' communication skills and building confidence in English language usage. We provide a supportive environment where students can practice and improve their English through various activities, workshops, and events.</p>
+                    
+                    <h3>Our Mission</h3>
+                    <p>To create a platform that empowers students to express themselves confidently in English and develop essential communication skills needed for academic and professional success.</p>
+                    
+                    <h3>Our Vision</h3>
+                    <p>To be the leading student organization that transforms individuals into confident, articulate communicators ready to excel in a global environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dean Section -->
+    <section id="dean" class="dean">
+        <div class="container">
+            <h2 class="section-title">Dean Training & Placements</h2>
+            <div class="dean-card">
+                <div class="dean-image">
+                    <img src="roopa mam.jpeg" alt="Dean's Photo">
+                </div>
+                <div class="dean-info">
+                    <h3>Ms.K.Roopa Akkesh</h3>
+                    <p class="designation">Dean of Training & Placements</p>
+                    <p class="quote">"Effective communication is the bridge between confusion and clarity."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Coordinators Section -->
+    <section id="faculty" class="faculty">
+        <div class="container">
+            <h2 class="section-title">Faculty Coordinators</h2>
+            <div class="faculty-grid">
+                <!-- Faculty Card 1 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">
+                        <img src="images/faculty1-placeholder.jpg" alt="Faculty Coordinator 1">
+                    </div>
+                    <div class="faculty-info">
+                        <h3>CH.Ratna Raju</h3>
+                        <p class="designation">Faculty corodinator</p>
+                    </div>
+                </div>
+                
+                <!-- Faculty Card 2 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">
+                        <img src="images/faculty2-placeholder.jpg" alt="Faculty Coordinator 2">
+                    </div>
+                    <div class="faculty-info">
+                        <h3>A.J.P.Suvarchala</h3>
+                        <p class="designation">Faculty corodinator</p>
+                    </div>
+                </div>
+                
+                <!-- Faculty Card 3 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">
+                        <img src="images/faculty3-placeholder.jpg" alt="Faculty Coordinator 3">
+                    </div>
+                    <div class="faculty-info">
+                        <h3>P.Priscilla</h3>
+                        <p class="designation">Faculty corodinator</p>
+                    </div>
+                </div>
+                
+                <!-- Faculty Card 4 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">
+                        <img src="jyothi mam.jpeg" alt="Faculty Coordinator 4">
+                    </div>
+                    <div class="faculty-info">
+                        <h3>S.Jyothi</h3>
+                        <p class="designation">Faculty corodinator</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Coordinators Section with more coordinators -->
+    <section id="students" class="students">
+        <div class="container">
+            <h2 class="section-title">Student Coordinators</h2>
+            <div class="student-grid" id="coordinators-container">
+                <!-- Student Card 1 -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="vaishnavi.jpeg" alt="Student Coordinator 1">
+                    </div>
+                    <div class="student-info">
+                        <h3>N.VAISHNAVI</h3>
+                        <p class="role">EVENT COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 2 -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="sree siri.jpeg" alt="Student Coordinator 2">
+                    </div>
+                    <div class="student-info">
+                        <h3>T.SREE SIRI</h3>
+                        <p class="role">EVENT COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 3 -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="nikitha.jpeg" alt="Student Coordinator 3">
+                    </div>
+                    <div class="student-info">
+                        <h3>P.V.N.S.NIKITHA</h3>
+                        <p class="role">EVENT MANAGER</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 4 -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="sireesha.jpeg" alt="Student Coordinator 4">
+                    </div>
+                    <div class="student-info">
+                        <h3>A.SIREESHA</h3>
+                        <p class="role">EVENT COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 5 -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="harshini.jpeg" alt="Student Coordinator 5">
+                    </div>
+                    <div class="student-info">
+                        <h3>G.SRI HARSHINI</h3>
+                        <p class="role">EVENT COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 6 -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="kk.jpeg" alt="Student Coordinator 6">
+                    </div>
+                    <div class="student-info">
+                        <h3>T.KEERTHI KIREETI</h3>
+                        <p class="role">TECHNICAL COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 7 -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="sanjay.jpeg" alt="Student Coordinator 7">
+                    </div>
+                    <div class="student-info">
+                        <h3>A.SREE SANJAY</h3>
+                        <p class="role">TECHNICAL COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 8 -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="meghana.jpeg" alt="Student Coordinator 8">
+                    </div>
+                    <div class="student-info">
+                        <h3>C.L.MEGHANA</h3>
+                        <p class="role">EVENT COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 9 (NEW) -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="rahul.jpeg" alt="Student Coordinator 9">
+                    </div>
+                    <div class="student-info">
+                        <h3>K.RAHUL</h3>
+                        <p class="role">EVENT COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 10 (NEW) -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="bharadhwaj.jpeg" alt="Student Coordinator 10">
+                    </div>
+                    <div class="student-info">
+                        <h3>M.SAI BHARADHWAJ</h3>
+                        <p class="role">DIGITAL MEDIA COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 11 (NEW) -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="sai.jpeg" alt="Student Coordinator 11">
+                    </div>
+                    <div class="student-info">
+                        <h3>K.V.SAI BABA</h3>
+                        <p class="role">DIGITAL MEDIA COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Student Card 12 (NEW) -->
+                <div class="student-card coordinator-card">
+                    <div class="student-image">
+                        <img src="rajesh.jpeg" alt="Student Coordinator 12">
+                    </div>
+                    <div class="student-info">
+                        <h3>M.RAJESH</h3>
+                        <p class="role">EVENT COORDINATOR</p>
+                        <div class="social-icons">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Activities Section -->
+    <section id="activities" class="activities">
+        <div class="container">
+            <h2 class="section-title">Past Activities</h2>
+            <div class="activities-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-slide">
+                        <img src="group2.jpg" alt="Activity 1">
+                        <div class="activity-info">
+                            <h3>orientation programme</h3>
+                            <p>July 2025</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="group2.jpg" alt="Activity 2">
+                        <div class="activity-info">
+                            <h3>Debate Competition</h3>
+                            <p>February 2024</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="group2.jpg" alt="Activity 3">
+                        <div class="activity-info">
+                            <h3>Group Discussion Session</h3>
+                            <p>January 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-index="0"></span>
+                    <span class="indicator" data-index="1"></span>
+                    <span class="indicator" data-index="2"></span>
+                </div>
+            </div>
+            <div class="activity-links">
+                <a href="https://www.youtube.com/@PaceAutonomous" class="btn"><i class="fab fa-youtube"></i> Watch on YouTube</a>
+                <a href="https://drive.google.com/file/d/1TjaFvBSrLupetx1_uuK55pgV7f-slQWq/view?usp=drive_link" class="btn"><i class="fab fa-google-drive"></i> View on Google Drive</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Invitation for Freshmen Section -->
+    <section id="invitation" class="invitation">
+        <div class="container">
+            <div class="invitation-card">
+                <h2 class="animated-text">We are excited to welcome the new batch!</h2>
+                <h3 class="animated-text">Shine bright at Comfluent 2025.</h3>
+                <a href="https://youtube.com/shorts/Ydmi8yW_7lo?si=ClErXwphrwSWf16f" class="btn">Join Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Social Media Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact & Social Media</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>btech.inc77@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 9581456310</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>College Campus, Taining and Placement cell, Room 101</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/pace_lingua_franca?igsh=MWF5dzZhMXA0Nmo0ZQ==" class="social-link instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Follow us on Instagram</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pace-its-ongole-133467285?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link linkedin">
+                        <i class="fab fa-linkedin"></i>
+                        <span>Connect on LinkedIn</span>
+                    </a>
+                    <a href="https://chat.whatsapp.com/I6c9ikYWZRXI2y34Lc8Y7K?mode=ems_copy_c" class="social-link whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Join WhatsApp Group</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Club Lingua Franca - The English Communication Club. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Create images folder -->
+    <script src="script.js"></script>
+</body>
+</
